@@ -1,0 +1,8 @@
+# Ignore database files
+*.db
+
+# Ignore node_modules
+node_modules/
+
+# Ignore environment files
+.env
